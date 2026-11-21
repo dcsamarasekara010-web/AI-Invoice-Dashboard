@@ -1,2 +1,5 @@
 *.db
 __pycache__/
+app*.py
+ai_app2.py
+check_models.py
