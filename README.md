@@ -10,6 +10,16 @@ An end-to-end, AI-powered web application that automates PDF invoice data extrac
 
 ---
 
+## 📸 Screenshots
+
+<img width="1897" height="912" alt="Screenshot 2026-11-21 182735" src="https://github.com/user-attachments/assets/914c0885-61bb-4d2f-8e9b-cdacce1e8d33" />
+
+<img width="1901" height="917" alt="Screenshot 2026-11-21 182847" src="https://github.com/user-attachments/assets/f7fa7723-4b1b-418a-9915-4947693506d1" />
+
+<img width="1897" height="900" alt="Screenshot 2026-11-21 182903" src="https://github.com/user-attachments/assets/f80d2106-ec61-4033-b2e3-86803e47a8de" />
+
+---
+
 ## ✨ Key Features
 
 - **🤖 Automated AI Extraction:** Extracts `Invoice Number`, `Date`, and `Total Amount` from uploaded PDF invoices in structured JSON format using **Google Gemini 3.5 Flash-Lite** and `pdfplumber`.
